@@ -8,13 +8,24 @@ flowchart TD
     B -->|Yes| C["Follow the removal prompt"]
     B -->|No| D["Install Clip Chopper"]
     C --> D
-    D --> E["Open the editor normally"]
+    D --> E{"Set up FFmpeg prompt?"}
+    E -->|Yes| F["Add the shared build and select Retry"]
+    E -->|No| G["Open a video"]
+    F --> G
 ```
 
 1. On the [latest release](https://github.com/valery-kirichenko/clip-chopper/releases/latest), choose the numbered `ClipChopper-<version>.exe` installer. Skip the older `DesktopApp` download.
 2. Run setup. For an upgrade, follow the prompt to remove the old version. Allow setup to install missing runtimes.
-3. Start Clip Chopper and choose **Open Folder**. Select a video and press Space to test playback.
+3. Start Clip Chopper as a regular user. Choose **Open Folder**, select a video and press Space.
 
-The installer includes FFmpeg. For exact dependencies, see the [release notes](https://github.com/valery-kirichenko/clip-chopper/releases/latest) and [installer script](https://github.com/valery-kirichenko/clip-chopper/blob/master/ClipChopper/Applications/ClipChopper.WinUIApp/Installer/Setup.iss).
+## Do I need FFmpeg?
+
+The [v2.0 installer](https://github.com/valery-kirichenko/clip-chopper/releases/tag/v2.0) includes FFmpeg. No extra setup is needed.
+
+If you see **Set up FFmpeg** in a [development build](https://github.com/valery-kirichenko/clip-chopper/pull/104), follow these steps.
+
+1. Download the [Windows x64 shared ZIP](https://github.com/GyanD/codexffmpeg/releases/download/9.0.2/ffmpeg-9.0.2-full_build-shared.zip). The player needs the DLLs as well as the tools.
+2. Extract the ZIP. Copy the contents of `bin` to the folder shown in the app, usually `%LOCALAPPDATA%\ClipChopper\FFmpeg\bin`.
+3. Select **Retry**. Leave PATH and any other FFmpeg installation unchanged.
 
 [Make a clip](https://github.com/valery-kirichenko/clip-chopper/wiki/Using-the-app) · [Troubleshoot startup](https://github.com/valery-kirichenko/clip-chopper/wiki/Troubleshooting)
