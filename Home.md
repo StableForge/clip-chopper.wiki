@@ -1,1 +1,14 @@
-Welcome to the clip-chopper wiki!
+# Clip Chopper
+
+Trim a video on Windows without re-encoding it. Start with the [latest installer](https://github.com/valery-kirichenko/clip-chopper/releases/latest) or [make your first clip](https://github.com/valery-kirichenko/clip-chopper/wiki/Using-the-app).
+
+| I want to… | Start here |
+| --- | --- |
+| Install or upgrade | [Windows requirements and setup](https://github.com/valery-kirichenko/clip-chopper/wiki/Installation-and-requirements) |
+| Mark a range or crop the picture | [Using the app](https://github.com/valery-kirichenko/clip-chopper/wiki/Using-the-app) |
+| Understand a limitation | [Drag and drop, cut points and audio](https://github.com/valery-kirichenko/clip-chopper/wiki/Known-limitations-and-FAQ) |
+| Fix a problem | [Troubleshooting](https://github.com/valery-kirichenko/clip-chopper/wiki/Troubleshooting) |
+| Build and test a change | [Building from source](https://github.com/valery-kirichenko/clip-chopper/wiki/Building-from-source) |
+| Follow a change to release | [Checks and releases](https://github.com/valery-kirichenko/clip-chopper/wiki/Checks-and-releases) |
+
+The [release notes](https://github.com/valery-kirichenko/clip-chopper/releases) describe each installer. The [repository](https://github.com/valery-kirichenko/clip-chopper) shows the current development version.

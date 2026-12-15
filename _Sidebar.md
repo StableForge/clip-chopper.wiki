@@ -1,0 +1,10 @@
+- [[Home]]
+- **Start here**
+  - [[Install or upgrade|Installation-and-requirements]]
+  - [[Make a clip|Using-the-app]]
+- **Help**
+  - [[Known limitations and FAQ|Known-limitations-and-FAQ]]
+  - [[Troubleshooting]]
+- **Contribute**
+  - [[Build from source|Building-from-source]]
+  - [[Checks and releases|Checks-and-releases]]
