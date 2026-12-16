@@ -1,6 +1,6 @@
 # Settings
 
-This page covers v2.1 development builds. The [v2.0 installer](https://github.com/valery-kirichenko/clip-chopper/releases/tag/v2.0) still uses the registry and includes FFmpeg.
+Starting with [v2.1.0](https://github.com/valery-kirichenko/clip-chopper/releases/tag/v2.1.0), Clip Chopper keeps your preferences and FFmpeg settings in one file.
 
 ## What does the editor remember?
 
@@ -16,8 +16,8 @@ The Video and Audio pages do not change the saved clip yet. See [Using the app](
 ## Where are my settings?
 
 Paste `%LOCALAPPDATA%\ClipChopper` into File Explorer. The app creates `settings.json` on your first change.
-If you upgrade from v1.5 or v2.0, close the app and follow the [one-time import instructions](https://github.com/valery-kirichenko/clip-chopper/blob/master/README.md#import-settings-from-v15-or-v20).
-The optional script needs PowerShell 7.4 or later. You can [download the source ZIP](https://github.com/valery-kirichenko/clip-chopper/archive/0fb4ec7c083b01badbc834ce436d60a9effb14c4.zip) and extract it first.
+If you upgrade from v1.5 or v2.0, you can import your last folder and sort order. Close the app and follow the [one-time import instructions](https://github.com/valery-kirichenko/clip-chopper/blob/v2.1.0/README.md#import-settings-from-v15-or-v20).
+The optional script needs PowerShell 7.4 or later. [Download the v2.1.0 source ZIP](https://github.com/valery-kirichenko/clip-chopper/archive/refs/tags/v2.1.0.zip) and extract it first.
 Run the command from the extracted folder that contains `README.md`. The script reads build settings from the source tree.
 It keeps choices you already saved and leaves the registry unchanged.
 

@@ -23,6 +23,7 @@ flowchart TD
 
 Keep Crop off for a quick trim at the original quality. Cropping changes the picture and requires a video encoder.
 
-In v2.1 development builds, use **Advanced Save > Output** to [remember a file type](https://github.com/valery-kirichenko/clip-chopper/wiki/Settings).
+Use **Advanced Save > Output** to [remember a file type](https://github.com/valery-kirichenko/clip-chopper/wiki/Settings).
+In v2.1, the Video and Audio pages do not change the saved clip.
 
 [Player controls](https://github.com/valery-kirichenko/clip-chopper/blob/master/ClipChopper/Applications/ClipChopper.WinUIApp/MainWindow.xaml) · [Save behavior](https://github.com/valery-kirichenko/clip-chopper/blob/master/ClipChopper/Applications/ClipChopper.WinUIApp/MainWindow.xaml.cs) · [Cut points and audio](https://github.com/valery-kirichenko/clip-chopper/wiki/Known-limitations-and-FAQ)

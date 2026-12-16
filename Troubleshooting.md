@@ -3,7 +3,7 @@
 | Symptom | First action |
 | --- | --- |
 | The app does not start | Run the [installer](https://github.com/valery-kirichenko/clip-chopper/wiki/Installation-and-requirements) and allow it to install the required runtimes. |
-| Setup cannot read the settings in a v2.1 development build | Check the JSON in [settings.json](https://github.com/valery-kirichenko/clip-chopper/wiki/Settings) and select **Retry**. |
+| Setup cannot read the settings | Check the JSON in [settings.json](https://github.com/valery-kirichenko/clip-chopper/wiki/Settings) and select **Retry**. |
 | Explorer ignores a drop | [Run the editor without administrator rights](https://github.com/valery-kirichenko/clip-chopper/wiki/Known-limitations-and-FAQ). |
 | The folder looks empty | Use **Refresh**. Check the [file types the player accepts](https://github.com/valery-kirichenko/clip-chopper/blob/master/ClipChopper/Applications/ClipChopper.WinUIApp/MainWindow.xaml.cs). |
 | Save fails | Try a new file name, the original file type and Crop off. |
@@ -13,6 +13,7 @@
 
 - **No download button.** Start Clip Chopper as a regular user. Administrator launches use the machine folder and ignore user settings.
 - **Download failed.** Check your connection. If GitHub is unavailable or the latest build is incompatible, [choose a compatible local build](https://github.com/valery-kirichenko/clip-chopper/wiki/Installation-and-requirements#do-i-need-ffmpeg).
+- **Download timed out.** The app allows 100 seconds for each read of the FFmpeg archive. A slow transfer can continue as long as data keeps arriving.
 - **Folder in use.** Setup leaves existing files alone. Choose the `bin` folder of another trusted shared build or set an empty [download folder](https://github.com/valery-kirichenko/clip-chopper/blob/master/ClipChopper/Libraries/ClipChopper.Configuration/README.md).
 - **Retry is unavailable after a load error.** Close the app. Check the shared build at the path shown. If you selected that folder, clear `ExistingFolder` in [settings](https://github.com/valery-kirichenko/clip-chopper/wiki/Settings). Restart the app.
 
