@@ -9,6 +9,13 @@
 | Save fails | Try a new file name, the original file type and Crop off. |
 | Only Crop fails | Draw a rectangle on the video. Check that the GPU and driver support [NVIDIA NVENC for H.264](https://github.com/valery-kirichenko/clip-chopper/blob/master/ClipChopper/Applications/ClipChopper.WinUIApp/MainWindow.xaml.cs). |
 
+## FFmpeg setup in v2.1
+
+- **No download button.** Start Clip Chopper as a regular user. Administrator launches use the machine folder and ignore user settings.
+- **Download failed.** Check your connection. If GitHub is unavailable or the latest build is incompatible, [choose a compatible local build](https://github.com/valery-kirichenko/clip-chopper/wiki/Installation-and-requirements#do-i-need-ffmpeg).
+- **Folder in use.** Setup leaves existing files alone. Choose the `bin` folder of another trusted shared build or set an empty [download folder](https://github.com/valery-kirichenko/clip-chopper/blob/master/ClipChopper/Libraries/ClipChopper.Configuration/README.md).
+- **Retry is unavailable after a load error.** Close the app. Check the shared build at the path shown. If you selected that folder, clear `ExistingFolder` in [settings](https://github.com/valery-kirichenko/clip-chopper/wiki/Settings). Restart the app.
+
 ## Report a problem
 
 If the error dialog offers **View Log**, copy the relevant lines. Remove private paths and file names.

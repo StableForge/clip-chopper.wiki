@@ -20,4 +20,6 @@ See the [stream selection in Save](https://github.com/valery-kirichenko/clip-cho
 
 ## Does every file type accept every codec?
 
-No. If a format change fails, try the source file type first. See [Troubleshooting](https://github.com/valery-kirichenko/clip-chopper/wiki/Troubleshooting).
+No. A standard trim copies the original streams. For example, WebM cannot store H.264 video.
+In v2.1, **Advanced Save > Output** remembers the file type across clips. Select **Same as source** to reset it.
+See [Troubleshooting](https://github.com/valery-kirichenko/clip-chopper/wiki/Troubleshooting).

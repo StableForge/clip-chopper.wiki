@@ -17,7 +17,9 @@ The Video and Audio pages do not change the saved clip yet. See [Using the app](
 
 Paste `%LOCALAPPDATA%\ClipChopper` into File Explorer. The app creates `settings.json` on your first change.
 If you upgrade from v1.5 or v2.0, close the app and follow the [one-time import instructions](https://github.com/valery-kirichenko/clip-chopper/blob/master/README.md#import-settings-from-v15-or-v20).
-The optional script keeps choices you already saved and leaves the registry unchanged.
+The optional script needs PowerShell 7.4 or later. You can [download the source ZIP](https://github.com/valery-kirichenko/clip-chopper/archive/0fb4ec7c083b01badbc834ce436d60a9effb14c4.zip) and extract it first.
+Run the command from the extracted folder that contains `README.md`. The script reads build settings from the source tree.
+It keeps choices you already saved and leaves the registry unchanged.
 
 ## When do I edit the file?
 
