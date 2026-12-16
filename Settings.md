@@ -22,7 +22,6 @@ The optional script keeps choices you already saved and leaves the registry unch
 ## When do I edit the file?
 
 For normal use, change your preferences in the editor. If you need a custom FFmpeg folder, close the app and follow the [settings reference](https://github.com/valery-kirichenko/clip-chopper/blob/master/README.md#settings-and-upgrades).
-If you used an older development build, move any custom entries from `ffmpeg.json` into the `FFmpeg` section.
 
 Restart the app or select **Retry** in [FFmpeg setup](https://github.com/valery-kirichenko/clip-chopper/wiki/Installation-and-requirements#do-i-need-ffmpeg).
 When you run as administrator, the player ignores custom FFmpeg settings and skips the user folder.
