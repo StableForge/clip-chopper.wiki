@@ -3,6 +3,7 @@
 | Symptom | First action |
 | --- | --- |
 | The app does not start | Run the [installer](https://github.com/valery-kirichenko/clip-chopper/wiki/Installation-and-requirements) and allow it to install the required runtimes. |
+| Setup cannot read the settings in a v2.1 development build | Check the JSON in [settings.json](https://github.com/valery-kirichenko/clip-chopper/wiki/Settings) and select **Retry**. |
 | Explorer ignores a drop | [Run the editor without administrator rights](https://github.com/valery-kirichenko/clip-chopper/wiki/Known-limitations-and-FAQ). |
 | The folder looks empty | Use **Refresh**. Check the [file types the player accepts](https://github.com/valery-kirichenko/clip-chopper/blob/master/ClipChopper/Applications/ClipChopper.WinUIApp/MainWindow.xaml.cs). |
 | Save fails | Try a new file name, the original file type and Crop off. |

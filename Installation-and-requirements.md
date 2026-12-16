@@ -22,13 +22,14 @@ flowchart TD
 
 The [v2.0 installer](https://github.com/valery-kirichenko/clip-chopper/releases/tag/v2.0) includes FFmpeg. No extra setup is needed.
 
-If you see **Set up FFmpeg** in a [development build](https://github.com/valery-kirichenko/clip-chopper/pull/104), follow these steps.
+If you see **Set up FFmpeg** in a v2.1 development build, follow these steps.
 
 1. Select **Get the latest FFmpeg release**. Choose the Windows x64 shared ZIP. On Gyan's page, look for `full_build-shared`.
 2. Extract the ZIP. Copy the contents of `bin` to the folder shown in the app. The player needs the DLLs as well as the tools.
 3. Select **Retry**. Leave PATH and any other FFmpeg installation unchanged.
 
 Older and newer builds can use incompatible DLLs. If Retry fails, use the tested version shown in the app.
-The link, tested version and folder names come from `ffmpeg.json` next to `ClipChopper.exe`. Retry reads that file again.
+
+See [Settings](https://github.com/valery-kirichenko/clip-chopper/wiki/Settings) to change the FFmpeg folder or import your old preferences.
 
 [Make a clip](https://github.com/valery-kirichenko/clip-chopper/wiki/Using-the-app) · [Troubleshoot startup](https://github.com/valery-kirichenko/clip-chopper/wiki/Troubleshooting)

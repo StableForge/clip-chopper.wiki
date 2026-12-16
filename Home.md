@@ -6,6 +6,7 @@ Trim a video on Windows without re-encoding it. Start with the [latest installer
 | --- | --- |
 | Install or upgrade | [Windows requirements and setup](https://github.com/valery-kirichenko/clip-chopper/wiki/Installation-and-requirements) |
 | Mark a range or crop the picture | [Using the app](https://github.com/valery-kirichenko/clip-chopper/wiki/Using-the-app) |
+| Keep a folder, sort order or file type | [Settings](https://github.com/valery-kirichenko/clip-chopper/wiki/Settings) |
 | Understand a limitation | [Drag and drop, cut points and audio](https://github.com/valery-kirichenko/clip-chopper/wiki/Known-limitations-and-FAQ) |
 | Fix a problem | [Troubleshooting](https://github.com/valery-kirichenko/clip-chopper/wiki/Troubleshooting) |
 | Build and test a change | [Building from source](https://github.com/valery-kirichenko/clip-chopper/wiki/Building-from-source) |

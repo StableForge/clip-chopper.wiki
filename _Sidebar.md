@@ -2,6 +2,7 @@
 - **Start here**
   - [[Install or upgrade|Installation-and-requirements]]
   - [[Make a clip|Using-the-app]]
+  - [[Settings]]
 - **Help**
   - [[Known limitations and FAQ|Known-limitations-and-FAQ]]
   - [[Troubleshooting]]
