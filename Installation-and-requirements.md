@@ -9,7 +9,7 @@ flowchart TD
     B -->|No| D["Install Clip Chopper"]
     C --> D
     D --> E{"Set up FFmpeg prompt?"}
-    E -->|Yes| F["Add the shared build and select Retry"]
+    E -->|Yes| F["Download FFmpeg or choose a folder"]
     E -->|No| G["Open a video"]
     F --> G
 ```
@@ -22,13 +22,15 @@ flowchart TD
 
 The [v2.0 installer](https://github.com/valery-kirichenko/clip-chopper/releases/tag/v2.0) includes FFmpeg. No extra setup is needed.
 
-If you see **Set up FFmpeg** in a v2.1 development build, follow these steps.
+In v2.1 development builds, **Set up FFmpeg** offers three options.
 
-1. Select **Get the latest FFmpeg release**. Choose the Windows x64 shared ZIP. On Gyan's page, look for `full_build-shared`.
-2. Extract the ZIP. Copy the contents of `bin` to the folder shown in the app. The player needs the DLLs as well as the tools.
-3. Select **Retry**. Leave PATH and any other FFmpeg installation unchanged.
+- **Download and install** gets Gyan's latest stable Windows x64 shared build from GitHub by default. You can cancel the download.
+- **Choose folder** lets you use the `bin` folder of a shared build you trust.
+- **Download manually** opens the releases page. Copy the contents of `bin` from the `full_build-shared` ZIP to the folder shown in the app. Select **Retry**.
 
-Older and newer builds can use incompatible DLLs. If Retry fails, use the tested version shown in the app.
+**Do I need the exact version shown?** No. **Tested with** tells you which release we tried.
+You can use a newer release, including a security update, as long as its x64 tools and shared libraries work with the player.
+Changes to library interfaces can require a Clip Chopper update.
 
 See [Settings](https://github.com/valery-kirichenko/clip-chopper/wiki/Settings) to change the FFmpeg folder or import your old preferences.
 
