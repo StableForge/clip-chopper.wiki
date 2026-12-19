@@ -6,8 +6,8 @@ Choose **Open Folder**, then select a video. Press Space to play. Press it again
 
 ## Save a clip
 
-1. Use the first marker button to set the start. The two marker buttons sit just left of Crop.
-2. Move to the end and use the second marker. Check the highlighted range on the timeline.
+1. Find the marker buttons next to **Crop**. Select the left marker to set the start.
+2. Move to the end of the clip and select the right marker. Check the highlighted range on the timeline.
 3. To keep only part of the picture, turn on **Crop** and drag a rectangle over the area to keep.
 4. Press **Ctrl+S** and choose a new file name. Open the saved file to check the cut.
 

@@ -1,6 +1,6 @@
 # Settings
 
-Starting with [v2.1.0](https://github.com/valery-kirichenko/clip-chopper/releases/tag/v2.1.0), Clip Chopper keeps your preferences and FFmpeg settings in one file.
+Starting with [v2.1.0](https://github.com/valery-kirichenko/clip-chopper/releases/tag/v2.1.0), Clip Chopper saves your preferences and FFmpeg settings in [`settings.json`](#where-are-my-settings).
 
 ## What does the editor remember?
 

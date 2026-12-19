@@ -21,7 +21,7 @@ flowchart TD
 ## Do I need FFmpeg?
 
 Yes. The [v2.1.0 installer](https://github.com/valery-kirichenko/clip-chopper/releases/tag/v2.1.0) leaves FFmpeg out.
-If Clip Chopper cannot find a compatible build, **Set up FFmpeg** offers three options.
+If Clip Chopper cannot find a compatible build, choose how to install or locate it in **Set up FFmpeg**.
 
 - **Download and install** gets Gyan's latest stable Windows x64 shared build from GitHub by default. You can cancel the download.
 - **Choose folder** lets you use the `bin` folder of a shared build you trust.
