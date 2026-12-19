@@ -5,11 +5,12 @@
 | The app does not start | Run the [installer](https://github.com/valery-kirichenko/clip-chopper/wiki/Installation-and-requirements) and allow it to install the required runtimes. |
 | Setup cannot read the settings | Check the JSON in [settings.json](https://github.com/valery-kirichenko/clip-chopper/wiki/Settings) and select **Retry**. |
 | Explorer ignores a drop | [Run the editor without administrator rights](https://github.com/valery-kirichenko/clip-chopper/wiki/Known-limitations-and-FAQ). |
-| The folder looks empty | Use **Refresh**. Check the [file types the player accepts](https://github.com/valery-kirichenko/clip-chopper/blob/master/ClipChopper/Applications/ClipChopper.WinUIApp/MainWindow.xaml.cs). |
-| Save fails | Try a new file name, the original file type and Crop off. |
-| Only Crop fails | Draw a rectangle on the video. Check that the GPU and driver support [NVIDIA NVENC for H.264](https://github.com/valery-kirichenko/clip-chopper/blob/master/ClipChopper/Applications/ClipChopper.WinUIApp/MainWindow.xaml.cs). |
+| The folder looks empty | Use **Refresh**. Check the [file types the player accepts](https://github.com/valery-kirichenko/clip-chopper/blob/master/ClipChopper/Libraries/ClipChopper.Domain/VideoExtension.cs). |
+| An encoder is unavailable | Open **Advanced Save > Video**. Choose a CPU encoder or select **Re-check encoders** after a driver change. |
+| Only Crop fails | A cropped trim needs NVIDIA H.264 and OpenCL. For a cropped MP4 alone, select **Re-encode** and clear **Write the compressed file separately** under **Output**. BT.2020 conversion still needs OpenCL. |
+| Save fails | Try the original file type with **Keep as is** and Crop off. If only compression failed, the finished trim is still in the output folder. |
 
-## FFmpeg setup in v2.1
+## FFmpeg setup
 
 - **No download button.** Start Clip Chopper as a regular user. Administrator launches use the machine folder and ignore user settings.
 - **Download failed.** Check your connection. If GitHub is unavailable or the latest build is incompatible, [choose a compatible local build](https://github.com/valery-kirichenko/clip-chopper/wiki/Installation-and-requirements#do-i-need-ffmpeg).

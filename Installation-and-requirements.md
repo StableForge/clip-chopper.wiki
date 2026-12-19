@@ -20,7 +20,7 @@ flowchart TD
 
 ## Do I need FFmpeg?
 
-Yes. The [v2.1.0 installer](https://github.com/valery-kirichenko/clip-chopper/releases/tag/v2.1.0) leaves FFmpeg out.
+Yes. From v2.1, FFmpeg is a separate download.
 If Clip Chopper cannot find a compatible build, choose how to install or locate it in **Set up FFmpeg**.
 
 - **Download and install** gets Gyan's latest stable Windows x64 shared build from GitHub by default. You can cancel the download.

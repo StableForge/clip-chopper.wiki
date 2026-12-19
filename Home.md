@@ -1,6 +1,6 @@
 # Clip Chopper
 
-Trim a video on Windows without re-encoding it. Start with the [latest installer](https://github.com/valery-kirichenko/clip-chopper/releases/latest) or [make your first clip](https://github.com/valery-kirichenko/clip-chopper/wiki/Using-the-app).
+Trim a video on Windows and make a compressed MP4 to share. Start with the [latest installer](https://github.com/valery-kirichenko/clip-chopper/releases/latest) or [make your first clip](https://github.com/valery-kirichenko/clip-chopper/wiki/Using-the-app).
 
 | I want to… | Start here |
 | --- | --- |
