@@ -9,3 +9,7 @@
 - **Contribute**
   - [[Build from source|Building-from-source]]
   - [[Checks and releases|Checks-and-releases]]
+- **Research**
+  - [[Study index|Research]]
+  - [[Run report|Research-Run-Report]]
+  - [[Formal verification|Verification-2026-12-20-Report]]
