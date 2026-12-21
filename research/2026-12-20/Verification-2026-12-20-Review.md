@@ -12,6 +12,7 @@ Study at [0ae7d50](https://github.com/valery-kirichenko/clip-chopper/tree/0ae7d5
   no blocking discrepancy. The extra review targeted range limits.
 - [The follow-up](#follow-up-audit) covered both maximum values and the
   two new menu claims.
+- [Replay limitations](#replay-limitations) distinguish a failed check from a detected defect.
 
 ## First snapshot
 
@@ -109,3 +110,13 @@ solvers and FFmpeg from their expected locations. The pinned bootstrap
 and solution build succeeded. The five verdict traces matched, including
 the nominal cap counterexample. The system SDK and package caches were
 already present.
+
+## Replay limitations
+
+These follow-up observations do not change the recorded claim counts. The published scripts retain the behavior of the tested snapshot.
+
+- A forced interruption can leave a scratch directory under `setup/replay-*`. The next manifest check can reject the extra files. Use a fresh copy. A future runner can move temporary work outside the manifest.
+- A timeout on a command does not guarantee that its descendants stopped. Check the process tree before retrying. Add an interruption test before using this runner in unattended jobs.
+- A changed comparison can generate an unsupported IL instruction. For example, changing the repeated-percent guard from `<=` to `<` can introduce `clt`. Rejection by the translator alone cannot demonstrate that the forecast property detected the fault.
+
+For a separate C# control, use 0%, 50%, 50% at elapsed seconds 0, 1, 2 in one stage. Inspect the remaining time at the last sample. The original implementation has no positive time left at that point. The faulty comparison recomputes two seconds remaining. Both still display 50%. Target the forecast, not just the percentage. This extra control is a follow-up experiment outside the pinned replay.
