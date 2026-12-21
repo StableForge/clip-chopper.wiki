@@ -9,7 +9,15 @@
 - **Contribute**
   - [[Build from source|Building-from-source]]
   - [[Checks and releases|Checks-and-releases]]
-- **Research**
-  - [[Study index|Research]]
-  - [[Run report|Research-Run-Report]]
-  - [[Formal verification|Verification-2026-12-20-Report]]
+- **Formal Verification**
+  - [[All verification runs|Research]]
+  - [[Run summaries|Research-Run-Report]]
+  - 2026-12-20
+    - [[Full report|Verification-2026-12-20-Report]]
+    - [[Claims and diagrams|Verification-2026-12-20-Claims]]
+    - [[Counterexamples|Verification-2026-12-20-Counterexamples]]
+    - [[Backlog decisions|Verification-2026-12-20-Decisions]]
+    - [[Architecture|Verification-2026-12-20-Architecture]]
+    - [[Roadmap|Verification-2026-12-20-Roadmap]]
+    - [[Independent review|Verification-2026-12-20-Review]]
+    - [[Replay kit|Verification-2026-12-20-Replay]]

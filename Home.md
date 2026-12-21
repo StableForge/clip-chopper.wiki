@@ -11,6 +11,6 @@ Trim a video on Windows and make a compressed MP4 to share. Start with the [late
 | Fix a problem | [Troubleshooting](https://github.com/valery-kirichenko/clip-chopper/wiki/Troubleshooting) |
 | Build and test a change | [Building from source](https://github.com/valery-kirichenko/clip-chopper/wiki/Building-from-source) |
 | Follow a change to release | [Checks and releases](https://github.com/valery-kirichenko/clip-chopper/wiki/Checks-and-releases) |
-| Explore experiments and evidence | [Research](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) |
+| Explore formal verification | [All verification runs](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) · [Run summaries](https://github.com/valery-kirichenko/clip-chopper/wiki/Research-Run-Report) |
 
 The [release notes](https://github.com/valery-kirichenko/clip-chopper/releases) describe each installer. The [repository](https://github.com/valery-kirichenko/clip-chopper) shows the current development version.

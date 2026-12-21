@@ -1,6 +1,8 @@
-# Research run report
+# Formal verification run summaries
 
-[Research index](https://github.com/valery-kirichenko/clip-chopper/wiki/Research)
+The [verification index](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) lists the articles and evidence for each run. Dates mark the start of each study.
+
+- [2026-12-20 · Editing and export](#2026-12-20--formal-verification) covers bitrate, crop, audio, file ownership and cancellation.
 
 ## 2026-12-20 · Formal verification
 

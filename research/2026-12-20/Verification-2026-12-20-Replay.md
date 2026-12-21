@@ -1,6 +1,6 @@
 # Clip Chopper verification kit
 
-[Research](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) · [Study](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay)
+[All runs](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/valery-kirichenko/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay)
 
 [Download the verification kit](https://raw.githubusercontent.com/wiki/valery-kirichenko/clip-chopper/research/2026-12-20/clip-chopper-current-verification.zip) including the interactive matrix, CSV, proof inputs, C# probes, scripts and logs. Extract the archive before opening `coverage.html`. The matrix works locally. Review scripts before running them.
 
