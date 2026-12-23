@@ -6,7 +6,7 @@ If Clip Chopper runs as administrator and Explorer runs with normal rights, Wind
 [User Interface Privilege Isolation (UIPI)](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-changewindowmessagefilterex#remarks) restricts messages from a process with lower privileges.
 
 Close the editor and start it normally. You can also use **Open Folder** inside the app.
-In [v2.0](https://github.com/valery-kirichenko/clip-chopper/releases/tag/v2.0), elevated file pickers have a [known problem](https://github.com/valery-kirichenko/clip-chopper/issues/60). For that version, restart without administrator rights first.
+In [v2.0](https://github.com/StableForge/clip-chopper/releases/tag/v2.0), elevated file pickers have a [known problem](https://github.com/StableForge/clip-chopper/issues/60). For that version, restart without administrator rights first.
 
 ## Why does the clip start a little early?
 
@@ -23,4 +23,4 @@ If you choose **Keep only selected tracks** and select none, the MP4 has no soun
 
 No. A standard trim copies the original streams. For example, WebM cannot store H.264 video.
 From v2.1, **Advanced Save > Output** remembers the file type across clips. Select **Same as source** to reset it.
-See [Troubleshooting](https://github.com/valery-kirichenko/clip-chopper/wiki/Troubleshooting).
+See [Troubleshooting](https://github.com/StableForge/clip-chopper/wiki/Troubleshooting).

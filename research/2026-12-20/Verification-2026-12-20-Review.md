@@ -1,8 +1,8 @@
 # Review and replay record
 
-[All runs](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/valery-kirichenko/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay)
+[All runs](https://github.com/StableForge/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/StableForge/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay)
 
-Study at [0ae7d50](https://github.com/valery-kirichenko/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay).
+Study at [0ae7d50](https://github.com/StableForge/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay).
 
 ## TLDR
 
@@ -43,11 +43,11 @@ scripts and sensitivity tests. These reviews predate the second snapshot.
 
 ## Second snapshot
 
-The [revision comparison](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Revisions) lists the evidence that needs
-fresh review. The [budget](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Budget) has an independent
+The [revision comparison](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Revisions) lists the evidence that needs
+fresh review. The [budget](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Budget) has an independent
 binary-search oracle, seven compiled faults and seven corresponding Dafny
-failures. The [stream model](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Audio) adds six controls.
-The [protocol](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Protocol) now checks the disabled-history path.
+failures. The [stream model](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Audio) adds six controls.
+The [protocol](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Protocol) now checks the disabled-history path.
 
 The original product test projects ran at `0ae7d50` before the research
 console ran. The result lines (`evidence/tests.txt`) record a Release x64
@@ -100,7 +100,7 @@ It did not repeat the full execution.
   the expected cases, first-above-int and above-max-bytes.
 - APPLY. Count completed named cases and parameter rejections at runtime.
 - APPLY. Point K21 at the throwing builder. The rate list is in
-  [VideoSettings.cs](https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Libraries/ClipChopper.Domain/VideoSettings.cs).
+  [VideoSettings.cs](https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Libraries/ClipChopper.Domain/VideoSettings.cs).
 - PARTIAL. The selected-output ratio is the primary discrimination test.
   Require comparable positive amplitudes in the deliberate three-tone
   control instead of relying on a near-zero absolute threshold.

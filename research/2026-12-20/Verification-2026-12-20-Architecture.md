@@ -1,10 +1,10 @@
 # Architecture and proof boundaries
 
-[All runs](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/valery-kirichenko/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay)
+[All runs](https://github.com/StableForge/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/StableForge/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay)
 
-Study at [0ae7d50](https://github.com/valery-kirichenko/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay).
+Study at [0ae7d50](https://github.com/StableForge/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay).
 
-For the later source review and changes to crop and audio, see [the backlog decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions). The original claims below apply only to the tested revision.
+For the later source review and changes to crop and audio, see [the backlog decisions](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions). The original claims below apply only to the tested revision.
 
 The target-size calculator is a separate library algorithm. Domain types, argument builders and
 several UI helpers run without a player. Mutable settings, callbacks,
@@ -40,7 +40,7 @@ flowchart LR
     Save --> Log["OperationLog"]
 ```
 
-[App](https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Applications/ClipChopper.WinUIApp/App.xaml.cs)
+[App](https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Applications/ClipChopper.WinUIApp/App.xaml.cs)
 starts the player or shows setup. The editor takes marks and preferences.
 It requests previews directly and saves through an export session.
 The export prepares names, runs a trim or an encode, publishes each
@@ -50,7 +50,7 @@ change editor preferences. The log records operation outcomes.
 ## Audit by responsibility
 
 The inventory (`inventory.csv`) assigns source and integration files to
-these groups. The [matrix](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) gives exact domains and links.
+these groups. The [matrix](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims) gives exact domains and links.
 Low effort means a local formula or finite decision. Medium needs an
 adapter or explicit state. High needs a stronger outside contract.
 
@@ -95,4 +95,4 @@ These are proposals. The tested production sources remain unchanged.
    queued close separately from an already visible question. Preserve
    cancellation after publication as a distinct state from rollback.
 
-The [roadmap](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Roadmap) orders these proposals by impact and cost.
+The [roadmap](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Roadmap) orders these proposals by impact and cost.

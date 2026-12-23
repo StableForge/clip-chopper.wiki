@@ -1,14 +1,14 @@
 # Formal verification run summaries
 
-The [verification index](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) lists the articles and evidence for each run. Dates mark the start of each study.
+The [verification index](https://github.com/StableForge/clip-chopper/wiki/Research) lists the articles and evidence for each run. Dates mark the start of each study.
 
 - [2026-12-20 · Editing and export](#2026-12-20--formal-verification) covers bitrate, crop, audio, file ownership and cancellation.
 
 ## 2026-12-20 · Formal verification
 
-[Full report](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Report) · [All findings](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Reproduce the study](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay)
+[Full report](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Report) · [All findings](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Reproduce the study](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay)
 
-The study examined two revisions. The final run targeted [0ae7d50](https://github.com/valery-kirichenko/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). The later review at [87dacdd](https://github.com/valery-kirichenko/clip-chopper/tree/87dacddcafde09d740ec69b40c03c1ec9fec4a4d) compared source files and backlog items. It did not rerun the proofs on that commit.
+The study examined two revisions. The final run targeted [0ae7d50](https://github.com/StableForge/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). The later review at [87dacdd](https://github.com/StableForge/clip-chopper/tree/87dacddcafde09d740ec69b40c03c1ec9fec4a4d) compared source files and backlog items. It did not rerun the proofs on that commit.
 
 ```mermaid
 pie showData
@@ -37,4 +37,4 @@ pie showData
 
 ### Follow-up
 
-Start with [#215](https://github.com/valery-kirichenko/clip-chopper/issues/215), [#209](https://github.com/valery-kirichenko/clip-chopper/issues/209), [#46](https://github.com/valery-kirichenko/clip-chopper/issues/46), [#218](https://github.com/valery-kirichenko/clip-chopper/issues/218) and [#212](https://github.com/valery-kirichenko/clip-chopper/issues/212). Review ownership in [#244](https://github.com/valery-kirichenko/clip-chopper/issues/244) and [#245](https://github.com/valery-kirichenko/clip-chopper/issues/245) and close behavior in [#246](https://github.com/valery-kirichenko/clip-chopper/issues/246). The [decision register](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions) records the deferred work and the events that justify another look.
+Start with [#215](https://github.com/StableForge/clip-chopper/issues/215), [#209](https://github.com/StableForge/clip-chopper/issues/209), [#46](https://github.com/StableForge/clip-chopper/issues/46), [#218](https://github.com/StableForge/clip-chopper/issues/218) and [#212](https://github.com/StableForge/clip-chopper/issues/212). Review ownership in [#244](https://github.com/StableForge/clip-chopper/issues/244) and [#245](https://github.com/StableForge/clip-chopper/issues/245) and close behavior in [#246](https://github.com/StableForge/clip-chopper/issues/246). The [decision register](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions) records the deferred work and the events that justify another look.

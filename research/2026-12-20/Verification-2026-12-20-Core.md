@@ -1,8 +1,8 @@
 # Algorithm proofs and source correspondence
 
-[All runs](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/valery-kirichenko/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay)
+[All runs](https://github.com/StableForge/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/StableForge/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay)
 
-Study at [0ae7d50](https://github.com/valery-kirichenko/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay).
+Study at [0ae7d50](https://github.com/StableForge/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay).
 
 ## TLDR
 
@@ -13,7 +13,7 @@ Study at [0ae7d50](https://github.com/valery-kirichenko/clip-chopper/tree/0ae7d5
 - [Review name optimality](#file-names), [geometry](#geometry),
   [event ordering](#editor-and-settings) and [the control faults](#controls).
 
-Run [the full kit](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay#replay) or, after bootstrap and build,
+Run [the full kit](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay#replay) or, after bootstrap and build,
 run this from the linked worktree root.
 
 ```powershell
@@ -277,5 +277,5 @@ files. The runner repeats the original obligations after the controls.
 [bv]: https://microsoft.github.io/z3guide/docs/theories/Bitvectors/
 [round]: https://learn.microsoft.com/en-us/dotnet/api/system.math.round?view=net-10.0
 [time]: https://github.com/dotnet/runtime/blob/v10.0.0/src/libraries/System.Private.CoreLib/src/System/TimeSpan.cs
-[guide]: https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/Docs/Clip%20Chopper%20-%20Setup%20and%20Saving.md
-[marks]: https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Tests/ClipChopper.WinUIApp.UiTests/Tests/MarkTimeTests.cs
+[guide]: https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/Docs/Clip%20Chopper%20-%20Setup%20and%20Saving.md
+[marks]: https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Tests/ClipChopper.WinUIApp.UiTests/Tests/MarkTimeTests.cs

@@ -6,7 +6,7 @@ Choose **Open Folder**, then select a video. Press Space to play. Press it again
 
 ## Save a clip in v2.2
 
-[Watch the 25-second demo](https://github.com/user-attachments/assets/297adc14-78ff-47ee-bd9b-6ac96bed948f) · [Watch individual features](https://github.com/valery-kirichenko/clip-chopper/issues/24)
+[Watch the 25-second demo](https://github.com/user-attachments/assets/297adc14-78ff-47ee-bd9b-6ac96bed948f) · [Watch individual features](https://github.com/StableForge/clip-chopper/issues/24)
 
 1. Press **I** to set the start and **O** to set the end. Check the highlighted range on the timeline.
 2. For exact times, select the clock. In the End field, enter `+45` for a 45-second clip.
@@ -45,4 +45,4 @@ The status bar estimates the time left in the current step. Progress starts over
 If you close the editor, the export continues while you choose **Finish and close**, **Cancel and close** or **Stay**.
 After **Finish and close**, select **Stay open** to continue editing after the save.
 
-[Saving guide](https://github.com/valery-kirichenko/clip-chopper/blob/v2.2.0/Docs/Clip%20Chopper%20-%20Setup%20and%20Saving.md#saving) · [Cut points and audio](https://github.com/valery-kirichenko/clip-chopper/wiki/Known-limitations-and-FAQ)
+[Saving guide](https://github.com/StableForge/clip-chopper/blob/v2.2.0/Docs/Clip%20Chopper%20-%20Setup%20and%20Saving.md#saving) · [Cut points and audio](https://github.com/StableForge/clip-chopper/wiki/Known-limitations-and-FAQ)

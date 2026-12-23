@@ -1,34 +1,34 @@
 # Clip Chopper verification report
 
-[All runs](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/valery-kirichenko/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay)
+[All runs](https://github.com/StableForge/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/StableForge/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay)
 
-Study at [0ae7d50](https://github.com/valery-kirichenko/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay).
+Study at [0ae7d50](https://github.com/StableForge/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay).
 
-For the later source review and changes to crop and audio, see [the backlog decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions). The original claims below apply only to the tested revision.
+For the later source review and changes to crop and audio, see [the backlog decisions](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions). The original claims below apply only to the tested revision.
 
 ## TLDR
 
 - [Results](#results) support a useful proof boundary around clip times,
   routing, naming and status transitions at `0ae7d50`.
-- [The size budget](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Budget) maximizes whole kbit/s in the
+- [The size budget](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Budget) maximizes whole kbit/s in the
   nominal model. A real one-frame export breaks a hard byte guarantee.
 - [The most actionable findings](#findings) concern crop preview and
   output. A one-pixel request reaches the encoder and fails.
 - [Evidence](#evidence) separates compiled methods, models, bounded
-  runs and unresolved claims. [Replay everything](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay#replay).
-- [Next steps](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Roadmap) prioritize user-visible discrepancies and
+  runs and unresolved claims. [Replay everything](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay#replay).
+- [Next steps](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Roadmap) prioritize user-visible discrepancies and
   file ownership before further proof coverage.
 
 ## Results
 
 This second snapshot used a detached worktree at
 `0ae7d50c9d7bb71395e9b9f499a04c875840aa90`. The local and remote
-default tips agreed at the [second snapshot](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Revisions). The original experiments ran locally.
+default tips agreed at the [second snapshot](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Revisions). The original experiments ran locally.
 The study changed no production file or remote reference.
 
-[The matrix](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) gives each property its own verdict, object,
+[The matrix](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims) gives each property its own verdict, object,
 input domain, assumptions, source location and evidence. Use the
-[CSV](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) for analysis. The rows have different scopes and
+[CSV](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims) for analysis. The rows have different scopes and
 costs. A file can contribute to several rows. They cannot establish a
 percentage of the application that is correct.
 
@@ -83,7 +83,7 @@ percentage of the application that is correct.
 
 ## Findings
 
-The [counterexample report](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Counterexamples) lists all 34 negative
+The [counterexample report](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Counterexamples) lists all 34 negative
 rows. U09 and R28 present two views of the same ownership issue.
 
 1. The original C# event bodies can keep a 16×16 preview visible after
@@ -116,14 +116,14 @@ rows. U09 and R28 present two views of the same ownership issue.
 
 | Area | Machine evidence | Remaining gap |
 | --- | --- | --- |
-| [Size budget](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Budget) | 38 Dafny batches, 29 decimal scales, seven paired faults and two C# diagnostics. | Rate inputs, API transfer and measured output. |
-| [Core](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Core) | 59 decoded method bodies. 178 paired SMT-LIB files. | Interpreter and BCL call contracts. |
+| [Size budget](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Budget) | 38 Dafny batches, 29 decimal scales, seven paired faults and two C# diagnostics. | Rate inputs, API transfer and measured output. |
+| [Core](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Core) | 59 decoded method bodies. 178 paired SMT-LIB files. | Interpreter and BCL call contracts. |
 | Name and option models (`core/Names.dfy`) | 22 and 6 Dafny verification batches. | Hand correspondence to C# and OS input. |
-| [Streams](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Audio) | 128 Dafny batches over 49 symbols. Four C# sources feed the adapter. | Full LINQ, native tools and identity after muxing. |
-| [Publication](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Protocol) | 350 states and 390 labeled edges. | Atomic move and external token model. |
-| [Cleanup](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Protocol#cleanup) | 22 states and 24 edges. | One path, two disposals and one replacement. |
-| [Editor](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Protocol#editor) | 3,768 states and 11,710 edges. | One active session and explicit external outcomes. |
-| [Setup](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Setup) | 216 solver obligations. 32,768 startup combinations twice, 14,580 metadata cases and 48 installation cases. | Stub HTTP, bound preferences and native compatibility. |
+| [Streams](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Audio) | 128 Dafny batches over 49 symbols. Four C# sources feed the adapter. | Full LINQ, native tools and identity after muxing. |
+| [Publication](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Protocol) | 350 states and 390 labeled edges. | Atomic move and external token model. |
+| [Cleanup](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Protocol#cleanup) | 22 states and 24 edges. | One path, two disposals and one replacement. |
+| [Editor](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Protocol#editor) | 3,768 states and 11,710 edges. | One active session and explicit external outcomes. |
+| [Setup](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Setup) | 216 solver obligations. 32,768 startup combinations twice, 14,580 metadata cases and 48 installation cases. | Stub HTTP, bound preferences and native compatibility. |
 
 Z3 and cvc5 agreed on 148 unsatisfiable violation queries and 30
 satisfiable examples, including reachability and controls. Each file
@@ -131,7 +131,7 @@ also requires a satisfiable domain. For 66 unsatisfiable results the
 runner enabled additional [internal proof checks][cvc]. This is a
 cross-solver comparison on shared formulas. It does not certify the
 translation. The expected answers (`evidence/expected.json`) keep solver
-witnesses separate from the [coverage rows](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims).
+witnesses separate from the [coverage rows](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims).
 
 The budget log (`evidence/budget.log`), core log (`evidence/core.log`), stream log (`evidence/streams.log`),
 graph log (`evidence/protocol.log`) and setup log (`evidence/setup.log`)
@@ -158,7 +158,7 @@ These results supply regression evidence only.
 
 The source inventory (`inventory.csv`) covers 87 non-test C# files plus
 XAML, configuration, build and setup inputs. The project targets .NET 10
-and WinUI on Windows. The [architecture audit](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Architecture) identifies
+and WinUI on Windows. The [architecture audit](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Architecture) identifies
 the effect boundaries and cost of extension. The [saving guide][saving],
 [configuration guide][preferences], call sites and tests define the starting
 contracts. A plausible stronger property stays a hypothesis until the
@@ -185,8 +185,8 @@ Tool references and direct local runs supplied the evidence.
 
 Keep the kit as a reproducible experiment. After assigning maintainers,
 adopt the small guard and sequence proofs first. Keep
-the claims specific to this revision. The [independent review](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Review) and
-[follow-up plan](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Roadmap) explain the checks and open questions.
+the claims specific to this revision. The [independent review](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Review) and
+[follow-up plan](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Roadmap) explain the checks and open questions.
 Neither the complete application nor the native media stack has a proof
 of freedom from defects.
 
@@ -200,5 +200,5 @@ of freedom from defects.
 [alloy]: https://alloytools.org/about.html
 [cbmc]: https://www.cprover.org/cbmc/
 [kani]: https://model-checking.github.io/kani/
-[saving]: https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/Docs/Clip%20Chopper%20-%20Setup%20and%20Saving.md
-[preferences]: https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Libraries/ClipChopper.Configuration/README.md
+[saving]: https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/Docs/Clip%20Chopper%20-%20Setup%20and%20Saving.md
+[preferences]: https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Libraries/ClipChopper.Configuration/README.md

@@ -1,10 +1,10 @@
 # Counterexamples and reproduction
 
-[All runs](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/valery-kirichenko/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay)
+[All runs](https://github.com/StableForge/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/StableForge/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay)
 
-Study at [0ae7d50](https://github.com/valery-kirichenko/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay).
+Study at [0ae7d50](https://github.com/StableForge/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay).
 
-For the later source review and changes to crop and audio, see [the backlog decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions). The original claims below apply only to the tested revision.
+For the later source review and changes to crop and audio, see [the backlog decisions](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions). The original claims below apply only to the tested revision.
 
 ## TLDR
 
@@ -17,20 +17,20 @@ For the later source review and changes to crop and audio, see [the backlog deci
 - [Time](#time), [tracks](#tracks), [protocols](#protocols) and
   [setup](#setup) include boundary inputs and hypothetical guarantees.
 
-Each ID names a claim in the [matrix](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims). The 34 negative
+Each ID names a claim in the [matrix](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims). The 34 negative
 rows include two views of one replacement scenario, deliberate stress
 inputs and proposed properties. Several rows concern the same behavior.
-The [full replay](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay#replay) runs every case below.
-The [original C#](https://github.com/valery-kirichenko/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper) stays unchanged.
+The [full replay](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay#replay) runs every case below.
+The [original C#](https://github.com/StableForge/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper) stays unchanged.
 
 An example is a small sufficient witness. A minimum is claimed only
 where a bound, the input format or breadth-first search establishes it.
-The [control faults](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Core#controls) are separate from these
+The [control faults](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Core#controls) are separate from these
 witnesses. They do not describe the original product.
 
 ## Size limit
 
-The [calculation proof](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Budget), C# search (`budget/Program.cs`)
+The [calculation proof](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Budget), C# search (`budget/Program.cs`)
 and CPU fixture (`probe/Exports.cs`) concern different claims.
 
 - **K04.** At one tick, no audio and MP4, 27392 whole bytes allow
@@ -52,7 +52,7 @@ and CPU fixture (`probe/Exports.cs`) concern different claims.
   automatically pass the calculator result to the exporter.
 - **K21.** For a silent 150-second MP4 at 20 MB the result is 1045
   kbit/s. A direct handoff to a libx264 ultrafast profile fails. The
-  [profile](https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Libraries/ClipChopper.Domain/VideoSettings.cs)
+  [profile](https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Libraries/ClipChopper.Domain/VideoSettings.cs)
   accepts only the fixed menu values. In the same case (`probe/Media.cs`)
   only 1000 kbit/s fits among those eight values. The user-facing
   integration must choose the rate domain explicitly.
@@ -70,7 +70,7 @@ and the FFmpeg probe (`core/ffmpeg_probe.py`).
 The previous result can stay visible as 16×16. A manual refresh corrects
 it. A proposed freshness rule requires a stale marker or updated result.
 
-[MainWindow](https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Applications/ClipChopper.WinUIApp/MainWindow.xaml.cs)
+[MainWindow](https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Applications/ClipChopper.WinUIApp/MainWindow.xaml.cs)
 lines 341–344 subscribe to the initial rectangle. Lines 1163–1165
 replace it without the subscription. The move changes the new object's
 endpoint. Its old subscriber at lines 1224–1228 receives no event.
@@ -210,7 +210,7 @@ and editor cases (`probe/Editor.cs`) keep assumptions explicit.
 ## Protocols
 
 Use the shortest graph traces (`evidence/protocol.log`) and
-[the model assumptions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Protocol). U09 also appears under
+[the model assumptions](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Protocol). U09 also appears under
 [files](#files). These traces alone establish no live UI failure.
 
 - **U05.** An external cancellation arrives after the last token guard
@@ -227,7 +227,7 @@ Use the shortest graph traces (`evidence/protocol.log`) and
 ## Setup
 
 See the setup evidence (`evidence/setup.log`) and
-[the induction argument](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Setup-Proofs). Both cases use controlled
+[the induction argument](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Setup-Proofs). Both cases use controlled
 C# dependencies. Neither cap is a stated product contract.
 
 - **F03.** Let the saved folder equal the user folder. Make it
@@ -241,6 +241,6 @@ C# dependencies. Neither cap is a stated product contract.
   also has one initial zero report. Callback count is distinct from
   visible redraw count.
 
-[display]: https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Applications/ClipChopper.WinUIApp/AdvancedSavePreviewPage.xaml.cs
-[filter]: https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Libraries/ClipChopper.Compression/VideoArguments.cs
+[display]: https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Applications/ClipChopper.WinUIApp/AdvancedSavePreviewPage.xaml.cs
+[filter]: https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Libraries/ClipChopper.Compression/VideoArguments.cs
 [crop]: https://ffmpeg.org/ffmpeg-filters.html#crop

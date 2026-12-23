@@ -1,8 +1,8 @@
 # Clip Chopper verification kit
 
-[All runs](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/valery-kirichenko/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay)
+[All runs](https://github.com/StableForge/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/StableForge/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay)
 
-[Download the verification kit](https://raw.githubusercontent.com/wiki/valery-kirichenko/clip-chopper/research/2026-12-20/clip-chopper-current-verification.zip) including the interactive matrix, CSV, proof inputs, C# probes, scripts and logs. Extract the archive before opening `coverage.html`. The matrix works locally. Review scripts before running them.
+[Download the verification kit](https://raw.githubusercontent.com/wiki/StableForge/clip-chopper/research/2026-12-20/clip-chopper-current-verification.zip) including the interactive matrix, CSV, proof inputs, C# probes, scripts and logs. Extract the archive before opening `coverage.html`. The matrix works locally. Review scripts before running them.
 
 SHA-256 of the public ZIP: `f200b2bf7233ea0cb0e42ddefbeb0dcce3e61ae95a00e245ae02888e4b8d0b65`.
 
@@ -12,18 +12,18 @@ After an interrupted run, start in a fresh directory. A leftover scratch folder 
 
 ## TLDR
 
-- [Read the findings](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Report#findings) for the second snapshot.
-- [Open the evidence](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) for the claim, its scope and method.
+- [Read the findings](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Report#findings) for the second snapshot.
+- [Open the evidence](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims) for the claim, its scope and method.
 - [Replay the study](#replay) with a local, pinned checkout.
 
-Read the [report](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Report) and open [the interactive matrix](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims)
-or [its CSV](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims). The [witnesses](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Counterexamples) distinguish
+Read the [report](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Report) and open [the interactive matrix](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims)
+or [its CSV](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims). The [witnesses](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Counterexamples) distinguish
 product behavior, controlled C# fixtures and model counterexamples.
-See the source inventory (`inventory.csv`), [architecture](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Architecture),
-[roadmap](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Roadmap) and [independent review](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Review).
+See the source inventory (`inventory.csv`), [architecture](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Architecture),
+[roadmap](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Roadmap) and [independent review](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Review).
 
-The study pins the snapshot that includes [the size budget](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Budget).
-[Revision notes](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Revisions) explain the changes from the first study.
+The study pins the snapshot that includes [the size budget](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Budget).
+[Revision notes](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Revisions) explain the changes from the first study.
 
 ## Replay
 
@@ -86,13 +86,13 @@ python3 -B artifacts/verification/setup/run.py
 python3 -B artifacts/verification/matrix.py
 ```
 
-The [core](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Core) runs only generated CPU media fixtures.
-The [stream proofs](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Audio) and size budget use Dafny.
-The [protocol graphs](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Protocol) use Python and a Git revision guard.
-The [setup probe](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Setup) uses stub HTTP, synthetic ZIP data
+The [core](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Core) runs only generated CPU media fixtures.
+The [stream proofs](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Audio) and size budget use Dafny.
+The [protocol graphs](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Protocol) use Python and a Git revision guard.
+The [setup probe](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Setup) uses stub HTTP, synthetic ZIP data
 and temporary folders. It never installs a real application.
 
-The ordinary [project tests](https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/Docs/Clip%20Chopper%20-%20Build%20and%20Test.md#tests)
+The ordinary [project tests](https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/Docs/Clip%20Chopper%20-%20Build%20and%20Test.md#tests)
 are separate. The [WinUI rules][ui] require the hidden desktop and one
 run at a time. Use an isolated host for the opt-in hardware tests.
 The captured summary (`evidence/tests.txt`) lists the skipped cases.
@@ -116,10 +116,10 @@ the instruction layout without a change in behavior.
 Bootstrap (`bootstrap.py`), the wheel pin (`core/requirements.txt`) and
 the Dafny installer (`streams/bootstrap.py`) record the download digests.
 The project owns the FFmpeg version and archive digest in
-[Directory.Build.props](https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Directory.Build.props).
+[Directory.Build.props](https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Directory.Build.props).
 
-[build]: https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/Docs/Clip%20Chopper%20-%20Build%20and%20Test.md#build-from-source
-[ui]: https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Tests/ClipChopper.WinUIApp.UiTests/README.md
+[build]: https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/Docs/Clip%20Chopper%20-%20Build%20and%20Test.md#build-from-source
+[ui]: https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Tests/ClipChopper.WinUIApp.UiTests/README.md
 [z3]: https://pypi.org/project/z3-solver/4.16.0.0/
 [cvc]: https://github.com/cvc5/cvc5/releases/tag/cvc5-1.4.2
 [dfy]: https://github.com/dafny-lang/dafny/releases/tag/v4.11.0

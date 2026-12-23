@@ -1,8 +1,8 @@
 # Largest whole bitrate under a nominal size limit
 
-[All runs](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/valery-kirichenko/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay)
+[All runs](https://github.com/StableForge/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/StableForge/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay)
 
-Study at [0ae7d50](https://github.com/valery-kirichenko/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay).
+Study at [0ae7d50](https://github.com/StableForge/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay).
 
 ## TLDR
 
@@ -67,7 +67,7 @@ enough capacity for the audio and one whole kbit/s.
 
 ## Replay
 
-Run the [full kit](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay#replay) for the paired K01–K05 queries
+Run the [full kit](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay#replay) for the paired K01–K05 queries
 and media case. Run this command for the model and C# oracle alone.
 
 ```powershell
@@ -116,9 +116,9 @@ that fits. RateContract (`probe/Media.cs`) shows that the command
 builder rejects 1045 and accepts 1000. This test connects the production
 APIs only in the probe.
 
-[code]: https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Libraries/ClipChopper.Compression/TargetSizeBudget.cs
-[tests]: https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Tests/ClipChopper.Compression.Tests/TargetSizeBudgetTests.cs
-[issue]: https://github.com/valery-kirichenko/clip-chopper/issues/217
-[retry]: https://github.com/valery-kirichenko/clip-chopper/issues/218
+[code]: https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Libraries/ClipChopper.Compression/TargetSizeBudget.cs
+[tests]: https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Tests/ClipChopper.Compression.Tests/TargetSizeBudgetTests.cs
+[issue]: https://github.com/StableForge/clip-chopper/issues/217
+[retry]: https://github.com/StableForge/clip-chopper/issues/218
 [decimal]: https://learn.microsoft.com/en-us/dotnet/fundamentals/runtime-libraries/system-decimal
 [division]: https://learn.microsoft.com/en-us/dotnet/api/system.numerics.biginteger.divide?view=net-10.0

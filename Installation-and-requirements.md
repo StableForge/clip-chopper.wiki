@@ -14,7 +14,7 @@ flowchart TD
     F --> G
 ```
 
-1. On the [latest release](https://github.com/valery-kirichenko/clip-chopper/releases/latest), choose the numbered `ClipChopper-<version>.exe` installer. Skip the older `DesktopApp` download.
+1. On the [latest release](https://github.com/StableForge/clip-chopper/releases/latest), choose the numbered `ClipChopper-<version>.exe` installer. Skip the older `DesktopApp` download.
 2. Close Clip Chopper and run setup. Review the Microsoft terms. For an upgrade, follow the prompt to remove the old version. Allow setup to install missing runtimes.
 3. Start Clip Chopper as a regular user. Choose **Open Folder**, select a video and press Space.
 
@@ -32,6 +32,6 @@ You can use a newer release, including a security update, as long as its x64 too
 Changes to library interfaces can require a Clip Chopper update.
 
 The app only downloads FFmpeg on request. Uninstalling Clip Chopper leaves your downloaded build and settings in place.
-See [Settings](https://github.com/valery-kirichenko/clip-chopper/wiki/Settings) to change the FFmpeg folder or import your old preferences.
+See [Settings](https://github.com/StableForge/clip-chopper/wiki/Settings) to change the FFmpeg folder or import your old preferences.
 
-[Make a clip](https://github.com/valery-kirichenko/clip-chopper/wiki/Using-the-app) · [Troubleshoot startup](https://github.com/valery-kirichenko/clip-chopper/wiki/Troubleshooting)
+[Make a clip](https://github.com/StableForge/clip-chopper/wiki/Using-the-app) · [Troubleshoot startup](https://github.com/StableForge/clip-chopper/wiki/Troubleshooting)

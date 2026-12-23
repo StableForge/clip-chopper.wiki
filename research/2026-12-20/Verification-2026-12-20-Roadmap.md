@@ -1,15 +1,15 @@
 # Formal verification roadmap
 
-[All runs](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/valery-kirichenko/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay)
+[All runs](https://github.com/StableForge/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/StableForge/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay)
 
-Study at [0ae7d50](https://github.com/valery-kirichenko/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay).
+Study at [0ae7d50](https://github.com/StableForge/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay).
 
-For the later source review and changes to crop and audio, see [the backlog decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions). The original claims below apply only to the tested revision.
+For the later source review and changes to crop and audio, see [the backlog decisions](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions). The original claims below apply only to the tested revision.
 
 Start with the cases that can change what a user sees or saves.
 For each completed proof task, a clean runner must accept the intended
 revision, reject a relevant fault and state its remaining assumptions.
-Use the [claim IDs](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) to find the evidence.
+Use the [claim IDs](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims) to find the evidence.
 
 ## Order of work
 
@@ -48,8 +48,8 @@ K21 shows that directly assigning the computed rate to an ordinary
 profile can fail validation. If the menu is mandatory, select the
 greatest offered rate that fits or report an unavailable choice.
 Give the measured output size a separate acceptance test before wiring
-the [calculator](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Budget) to the editor. K19 supplies a small
-CPU counterexample. The [retry design](https://github.com/valery-kirichenko/clip-chopper/issues/218)
+the [calculator](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Budget) to the editor. K19 supplies a small
+CPU counterexample. The [retry design](https://github.com/StableForge/clip-chopper/issues/218)
 calls for at most two retries. Test nonmonotone byte counts, an early fit,
 a failed attempt and cancellation. Keep the smallest finished candidate
 after exhausting the budget and publish at most one main file. No retry
@@ -83,7 +83,7 @@ state machine was present in the measured calculator.
 ## Candidate CI sequence
 
 No workflow or repository settings changed. These steps are a local
-proposal for [unit-tests.yml](https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/.github/workflows/unit-tests.yml).
+proposal for [unit-tests.yml](https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/.github/workflows/unit-tests.yml).
 
 1. First make the kit an approved, versioned test asset. Key caches by the
    solver digests, SDK and source tree. Run the two-solver replay and

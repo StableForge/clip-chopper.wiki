@@ -1,8 +1,8 @@
 # All 283 claims
 
-[All runs](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/valery-kirichenko/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay)
+[All runs](https://github.com/StableForge/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/StableForge/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay)
 
-Each row records a property at the tested revision. These counts describe the selected claims. They cannot measure the percentage of correct code. The [interactive matrix and CSV](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay) include tools, domains, assumptions and evidence paths.
+Each row records a property at the tested revision. These counts describe the selected claims. They cannot measure the percentage of correct code. The [interactive matrix and CSV](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay) include tools, domains, assumptions and evidence paths.
 
 ```mermaid
 pie showData
@@ -16,11 +16,11 @@ pie showData
 
 | Result | Rows | Read the claims |
 | --- | ---: | --- |
-| Formally verified | 85 | [View rows](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Formal) |
-| Conditionally verified | 78 | [View rows](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Conditional) |
-| Bounded verification | 61 | [View rows](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Bounded) |
-| Counterexample found | 34 | [View rows](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Witnesses) |
-| Not verified | 25 | [View rows](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Open) |
+| Formally verified | 85 | [View rows](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Formal) |
+| Conditionally verified | 78 | [View rows](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Conditional) |
+| Bounded verification | 61 | [View rows](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Bounded) |
+| Counterexample found | 34 | [View rows](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Witnesses) |
+| Not verified | 25 | [View rows](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Open) |
 
 ## From a request to a file
 
@@ -39,7 +39,7 @@ flowchart TD
     J --> H
 ```
 
-This is the proposed Target Size path. The experiment passed the rate to the encoder manually. See [#46](https://github.com/valery-kirichenko/clip-chopper/issues/46) and [#218](https://github.com/valery-kirichenko/clip-chopper/issues/218) for the feature and retry policy.
+This is the proposed Target Size path. The experiment passed the rate to the encoder manually. See [#46](https://github.com/StableForge/clip-chopper/issues/46) and [#218](https://github.com/StableForge/clip-chopper/issues/218) for the feature and retry policy.
 
 ## State graphs
 
@@ -62,4 +62,4 @@ flowchart LR
     H -->|Failure| I["File ready with warning"]
 ```
 
-This diagram shows the publication decision. The [protocol study](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Protocol) covers the bounds and assumptions. A stop after permission may arrive too late for the move.
+This diagram shows the publication decision. The [protocol study](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Protocol) covers the bounds and assumptions. A stop after permission may arrive too late for the move.

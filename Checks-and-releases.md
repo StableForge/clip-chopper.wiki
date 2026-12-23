@@ -15,6 +15,6 @@ flowchart TD
 
 | Stage | What to look for |
 | --- | --- |
-| Automated checks | [GitHub Actions](https://github.com/valery-kirichenko/clip-chopper/actions) shows the result for each commit. The [CodeQL workflow](https://github.com/valery-kirichenko/clip-chopper/blob/master/.github/workflows/codeql-analysis.yml) defines the build and analysis. |
-| Local tests | Run the [Windows suite](https://github.com/valery-kirichenko/clip-chopper/blob/master/ClipChopper/Tests/ClipChopper.WinUIApp.UiTests/README.md) and review any skips. |
-| Release | A maintainer tests the [installer](https://github.com/valery-kirichenko/clip-chopper/blob/master/ClipChopper/Applications/ClipChopper.WinUIApp/Installer/Setup.iss) and publishes the download and notes on [Releases](https://github.com/valery-kirichenko/clip-chopper/releases). |
+| Automated checks | [GitHub Actions](https://github.com/StableForge/clip-chopper/actions) shows the result for each commit. The [CodeQL workflow](https://github.com/StableForge/clip-chopper/blob/master/.github/workflows/codeql-analysis.yml) defines the build and analysis. |
+| Local tests | Run the [Windows suite](https://github.com/StableForge/clip-chopper/blob/master/ClipChopper/Tests/ClipChopper.WinUIApp.UiTests/README.md) and review any skips. |
+| Release | A maintainer tests the [installer](https://github.com/StableForge/clip-chopper/blob/master/ClipChopper/Applications/ClipChopper.WinUIApp/Installer/Setup.iss) and publishes the download and notes on [Releases](https://github.com/StableForge/clip-chopper/releases). |

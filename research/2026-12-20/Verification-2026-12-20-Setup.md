@@ -1,8 +1,8 @@
 # FFmpeg setup
 
-[All runs](https://github.com/valery-kirichenko/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/valery-kirichenko/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay)
+[All runs](https://github.com/StableForge/clip-chopper/wiki/Research) · [2026-12-20](https://github.com/StableForge/clip-chopper/wiki/Research#2026-12-20) · [Full report](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Report) · [Decisions](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Decisions) · [Claims](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Claims) · [Replay](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay)
 
-Study at [0ae7d50](https://github.com/valery-kirichenko/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Replay).
+Study at [0ae7d50](https://github.com/StableForge/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90). Paths to probes, models and logs refer to the [downloadable kit](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Replay).
 
 ## TLDR
 
@@ -20,7 +20,7 @@ run.py (`setup/run.py`) pins the input files by SHA-256 after CRLF normalization
 It copies their original bytes into a fresh directory under this folder.
 It builds SetupProbe.csproj (`setup/SetupProbe.csproj`) in Release x64. A clean
 rebuild after the controls must reproduce the first result.
-The [proofs](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Setup-Proofs) cover models. The matrix (`setup/matrix.csv`) separates
+The [proofs](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Setup-Proofs) cover models. The matrix (`setup/matrix.csv`) separates
 them from the finite checks below. A disconnected run needs no FFmpeg.
 
 ## Startup
@@ -86,7 +86,7 @@ The C# downloader reads real ZIPs and writes inside its disposable tree.
 The probe substitutes two harmless files and a predicate for native DLLs.
 The extra entry must stay out of the installation. A successful retry
 also forwards the chosen version and destination for a 10,001-byte ZIP.
-For the [progress examples](https://github.com/valery-kirichenko/clip-chopper/wiki/Verification-2026-12-20-Setup-Proofs#progress), the probe uses
+For the [progress examples](https://github.com/StableForge/clip-chopper/wiki/Verification-2026-12-20-Setup-Proofs#progress), the probe uses
 one-byte reads on invalid archives and 100-byte reads on the valid ZIP.
 
 ## Controls
@@ -101,7 +101,7 @@ progress, drop the requested version or log the wrong operation. The script prin
 ## Scope
 
 The [setup guide][guide] and the
-[settings guide](https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Libraries/ClipChopper.Configuration/README.md)
+[settings guide](https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Libraries/ClipChopper.Configuration/README.md)
 give the contract.
 The [source tests][tests] cover loaded settings, compatibility, startup
 and interrupted transfers. These probes exclude actual settings binding,
@@ -109,5 +109,5 @@ native loading, UI rendering, arbitrary path syntax, delays, concurrent
 setup attempts and unmodeled storage faults. A failed cleanup can retain
 staged files. Cancellation after the final guard can still permit a move.
 
-[guide]: https://github.com/valery-kirichenko/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/Docs/Clip%20Chopper%20-%20Setup%20and%20Saving.md#ffmpeg
-[tests]: https://github.com/valery-kirichenko/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Tests/ClipChopper.WinUIApp.UiTests/Tests
+[guide]: https://github.com/StableForge/clip-chopper/blob/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/Docs/Clip%20Chopper%20-%20Setup%20and%20Saving.md#ffmpeg
+[tests]: https://github.com/StableForge/clip-chopper/tree/0ae7d50c9d7bb71395e9b9f499a04c875840aa90/ClipChopper/Tests/ClipChopper.WinUIApp.UiTests/Tests
